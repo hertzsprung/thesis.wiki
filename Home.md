@@ -12,7 +12,24 @@ Chris Eldred has a bunch more desirable properties from [his PDEs on the Sphere 
   
 ### Meshes
 
-* Models of the atmosphere and ocean are using increasingly fine horizontal mesh spacing 
+1. Models of the atmosphere and ocean are using increasingly fine horizontal mesh spacing, giving rise to several difficulties:
+    * lat-lon meshes hinder computational scalability or constrain max time-steps
+    * finer meshes resolve small-scale steep slopes that can degrade the quality of terrain-following meshes and increase advection and pressure gradient errors
+    * uniform fine mesh spacing increases compute time and storage
+2. This has motivated research into different approaches to meshing:
+    * quasi-uniform horizontal meshes
+    * alternative vertical meshes such as cut cell meshes
+    * mesh refinement and mesh adaptivity
+3. But these alternative approaches come with their own difficulties:
+    * it's less straightforward to obtain desirable properties on quasi-uniform meshes compared to lat-lon meshes
+    * cut cell meshes can suffer from the small cell problem
+    * TODO: mesh refinement and adaptivity
+
+
+
+----
+
+# Miscellaneous notes
 
 * Many of these desirable properties are satisfied straightforwardly on latitude-longitude meshes, but such meshes hinder scalability on parallel computers (TODO: Matt Norman disagrees, says this is an orthogonal issue) ... they severely constrain the maximum time-step for Eulerian methods, or require communication between non-neighbouring computers for semi-Lagrangian methods.  These problems are getting worse with finer horizontal mesh spacing.
 * Alternative, quasi-uniform meshes avoid these scalability/time-step limitations, but it is less straightforward to obtain all the desirable properties
@@ -22,6 +39,7 @@ Chris Eldred has a bunch more desirable properties from [his PDEs on the Sphere 
 * DWD ICON is icosahedral
 * ECMWF FVM is octahedral, but supports any mesh type ([Smolarkiewicz et al. 2016](https://doi.org/10.1016/j.jcp.2016.03.015))
 * GEM is ying-yang
+* what about spectral models?  
 
 * operational models:
   * GRAPES (China) is lat-lon I think ([XueSheng et al. 2007](https://doi.org/10.1007/s11430-007-0124-7))
@@ -36,3 +54,4 @@ Chris Eldred has a bunch more desirable properties from [his PDEs on the Sphere 
   * HOMME?
   * MPAS?
   * WRF?
+  * ASAM?
