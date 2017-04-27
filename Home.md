@@ -1,5 +1,3 @@
-## Motivation
-
 * Dynamical cores have several desirable numerical properties ([Staniforth & Thuburn 2012](https://doi.org/10.1002/qj.958))
   * conservation of mass, energy and angular momentum
   * accurate balance and adjustment
