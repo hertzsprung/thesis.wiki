@@ -7,8 +7,12 @@
   * no spurious vorticity
   * better than first-order convergence
   * lack of grid imprinting
+
+Chris Eldred has a bunch more desirable properties from [his PDEs on the Sphere talk](https://www.dropbox.com/sh/7cd92ln6k3yxzki/AACtnG2vbWaPistfV19leFKia/Thursday/Session1?dl=0&preview=eldred.pdes2017.pdf)
   
 ### Meshes
+
+* Models of the atmosphere and ocean are using increasingly fine horizontal mesh spacing 
 
 * Many of these desirable properties are satisfied straightforwardly on latitude-longitude meshes, but such meshes hinder scalability on parallel computers (TODO: Matt Norman disagrees, says this is an orthogonal issue) ... they severely constrain the maximum time-step for Eulerian methods, or require communication between non-neighbouring computers for semi-Lagrangian methods.  These problems are getting worse with finer horizontal mesh spacing.
 * Alternative, quasi-uniform meshes avoid these scalability/time-step limitations, but it is less straightforward to obtain all the desirable properties
