@@ -27,7 +27,7 @@ Chris Eldred has a bunch more desirable properties from [his PDEs on the Sphere 
 
 This PhD develops
 1. an advection scheme that is accurate on many types of horizontal and vertical mesh.  The advection scheme conserves mass, is second-order convergent and does not produce grid imprinting.
-2. a new type of vertical mesh that improves mesh quality compared to terrain-following meshes and cut cell meshes.  The mesh improves the accuracy of hydrostatic balance 
+2. a new type of vertical mesh that improves mesh quality compared to terrain-following meshes and cut cell meshes.  The mesh enables longer time-steps compared to cut cell meshes and improves the accuracy of hydrostatic balance compared to terrain-following meshes.
 3. a generalisation of the Charney--Phillips vertical staggering that is suitable for arbitrary meshes
 
 In addition, the PhD uses variants of the same numerical model to enable like-for-like comparisons across different types of mesh, different advection schemes and different staggerings of variables.
