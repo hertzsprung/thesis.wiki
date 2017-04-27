@@ -22,8 +22,7 @@ Chris Eldred has a bunch more desirable properties from [his PDEs on the Sphere 
     * mesh refinement and mesh adaptivity
 3. But these alternative approaches come with their own difficulties:
     * it's less straightforward to obtain desirable properties on quasi-uniform meshes compared to lat-lon meshes ([Staniforth & Thuburn 2012](https://doi.org/10.1002/qj.958))
-    * cut cell meshes can suffer from the small cell problem ([Klein et al. 2009](https://doi.org/10.1098/
-rsta.2009.0174)) and can reduce advection accuracy ([Steppeler & Klemp 2017](https://doi.org/10.1175/MWR-D-16-0308.1))
+    * cut cell meshes can suffer from the small cell problem ([Klein et al. 2009](https://doi.org/10.1098/rsta.2009.0174)) and can reduce advection accuracy ([Steppeler & Klemp 2017](https://doi.org/10.1175/MWR-D-16-0308.1))
     * the Charney--Phillips vertical staggering is popular for models using structured meshes, but no Charney--Phillips formulation exists for arbitrary meshes that can arise from mesh refinement or mesh adaptivity
 
 This PhD develops
