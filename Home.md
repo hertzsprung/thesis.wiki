@@ -1,6 +1,6 @@
 ## Motivation
 
-* Dynamical cores have several desirable properties [Staniforth & Thuburn 2012](https://doi.org/10.1002/qj.958)
+* Dynamical cores have several desirable properties ([Staniforth & Thuburn 2012](https://doi.org/10.1002/qj.958))
   * conservation of mass, energy and angular momentum
   * accurate balance and adjustment
   * absence of computational modes
@@ -12,8 +12,23 @@
 
 * Many of these desirable properties are satisfied straightforwardly on latitude-longitude meshes, but such meshes hinder scalability on parallel computers (TODO: Matt Norman disagrees, says this is an orthogonal issue) ... they severely constrain the maximum time-step for Eulerian methods, or require communication between non-neighbouring computers for semi-Lagrangian methods.  These problems are getting worse with finer horizontal mesh spacing.
 * Alternative, quasi-uniform meshes avoid these scalability/time-step limitations, but it is less straightforward to obtain all the desirable properties
-* Of these alternatives, there is no consensus on which is preferable.  Many operational centres are hedging their bets by deferring this decision and developing numerical methods that are suitable for many types of mesh.
+* Of these alternatives, there is no consensus on which is preferable.  Many operational centres are deferring this decision and developing numerical methods that are suitable for many types of mesh.
 
-* UK Met Office is moving away from lat-lon, likely 
+* UK Met Office is moving away from lat-lon, likely to a type of cubed-sphere mesh [TODO: citation]
 * DWD ICON is icosahedral
-* ECMWF FVM is octahedral
+* ECMWF FVM is octahedral, but supports any mesh type ([Smolarkiewicz et al. 2016](https://doi.org/10.1016/j.jcp.2016.03.015))
+* GEM is ying-yang
+
+* what else is operational?
+
+* research models:
+  * [DYNAMICO](http://www.lmd.polytechnique.fr/~dubos/DYNAMICO/) uses icosahedra, set to replace LMDZ4 which uses lat-lon mesh
+
+  * FV3?
+  * NICAM? (Japan)
+  * HOMME?
+  * MPAS?
+  * NCEP GFS?
+  * WRF?
+  * GRAPES? (China)
+  * KIM (Korea) is cubed-sphere ([Yi & Park 2017](https://doi.org/10.1016/j.jcp.2017.02.067))
