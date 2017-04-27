@@ -19,16 +19,16 @@
 * ECMWF FVM is octahedral, but supports any mesh type ([Smolarkiewicz et al. 2016](https://doi.org/10.1016/j.jcp.2016.03.015))
 * GEM is ying-yang
 
-* what else is operational?
+* operational models:
+  * GRAPES (China) is lat-lon I think ([XueSheng et al. 2007](https://doi.org/10.1007/s11430-007-0124-7))
+  * KIM (Korea) is cubed-sphere ([Yi & Park 2017](https://doi.org/10.1016/j.jcp.2017.02.067))
+  * NCEP GFS?
 
 * research models:
   * [DYNAMICO](http://www.lmd.polytechnique.fr/~dubos/DYNAMICO/) uses icosahedra, set to replace LMDZ4 which uses lat-lon mesh
-
+  * CAM?
   * FV3?
-  * NICAM? (Japan)
+  * NICAM (Japan)?
   * HOMME?
   * MPAS?
-  * NCEP GFS?
   * WRF?
-  * GRAPES? (China)
-  * KIM (Korea) is cubed-sphere ([Yi & Park 2017](https://doi.org/10.1016/j.jcp.2017.02.067))
