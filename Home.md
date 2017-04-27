@@ -41,6 +41,9 @@ Chris Eldred has a bunch more desirable properties from [his PDEs on the Sphere 
 * GEM is ying-yang
 * what about spectral models?  
 
+
+More models, maybe see [Saito 2007](https://doi.org/10.2151/jmsj.85B.271)
+
 * operational models:
   * GRAPES (China) is lat-lon I think ([XueSheng et al. 2007](https://doi.org/10.1007/s11430-007-0124-7))
   * KIM (Korea) is cubed-sphere ([Yi & Park 2017](https://doi.org/10.1016/j.jcp.2017.02.067))
