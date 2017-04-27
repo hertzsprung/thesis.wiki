@@ -17,7 +17,7 @@ Chris Eldred has a bunch more desirable properties from [his PDEs on the Sphere 
     * finer meshes resolve small-scale steep slopes that can degrade the quality of terrain-following meshes and increase advection and pressure gradient errors
     * uniform fine mesh spacing increases compute time and storage
 2. This has motivated research into different approaches to meshing:
-    * quasi-uniform horizontal meshes
+    * spherical, quasi-uniform horizontal meshes such as cubed-sphere meshes and icosahedral meshes
     * alternative vertical meshes such as cut cell meshes
     * mesh refinement and mesh adaptivity
 3. But these alternative approaches come with their own difficulties:
@@ -25,7 +25,10 @@ Chris Eldred has a bunch more desirable properties from [his PDEs on the Sphere 
     * cut cell meshes can suffer from the small cell problem
     * TODO: mesh refinement and adaptivity
 
-
+This PhD develops
+1. an advection scheme that is suitable for many types of horizontal and vertical mesh
+2. a slanted cell vertical mesh that improves mesh quality compared to terrain-following meshes and cut cell meshes
+3. a generalisation of the Charney--Phillips vertical staggering that is suitable for arbitrary meshes
 
 ----
 
