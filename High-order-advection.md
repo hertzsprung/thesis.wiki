@@ -1,8 +1,7 @@
 ## Next steps
 
 - rougher non-uniform 1D mesh
-- 2D seems like a big job!
-- first need to compute volume and face moments in OpenFOAM (use existing library?)
+- for 2D in OpenFOAM, first need to compute volume and face moments in OpenFOAM (use existing library?)
 
 ## Literature
 
