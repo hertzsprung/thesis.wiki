@@ -8,6 +8,7 @@ Dempsey and Davis 1998;
   * causes spurious circulations ([Fast 2003](https://doi.org/10.1175/1520-0434(2003)018<1192:FOVCUT>2.0.CO;2))
   * improvements to pressure gradient calculations:
     * [Mahrer 1984](https://doi.org/10.1175/1520-0493(1984)112<0918:AINAOT>2.0.CO;2)
+    * [Shchepetkin and McWilliams 2003](https://doi.org/10.1029/2001JC001047) for the ocean
     * [Klemp 2011](https://doi.org/10.1175/MWR-D-10-05046.1)
     * [Zaengl 2012](https://doi.org/10.1175/MWR-D-12-00049.1) instead computes horizontal pressure gradients in the physical domain, but this means calculation is no longer compact
   * resting atmosphere tests help to isolate numerical errors associated with pressure gradient calculations
